@@ -1,0 +1,12 @@
+**/build/
+**/managed_components/
+**/wifi_credentials.h
+**/firmware_private.pem
+**/*private*.key
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+**/ota_status.json

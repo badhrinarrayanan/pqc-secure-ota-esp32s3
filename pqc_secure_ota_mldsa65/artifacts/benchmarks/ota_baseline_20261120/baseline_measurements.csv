@@ -1,0 +1,26 @@
+algorithm,metric,value,unit
+ECDSA_P256,firmware_size_bytes,928240,bytes
+ECDSA_P256,total_ota_duration_us,10965331,us
+ECDSA_P256,download_loop_duration_us,3425800,us
+ECDSA_P256,flash_write_time_us,2567416,us
+ECDSA_P256,sha256_update_time_us,122166,us
+ECDSA_P256,signature_verification_algorithm,ECDSA P-256,algorithm
+ECDSA_P256,signature_verification_time_us,430829,us
+ECDSA_P256,free_heap_before_verification_bytes,271492,bytes
+ECDSA_P256,free_heap_after_verification_bytes,273588,bytes
+ECDSA_P256,minimum_free_heap_bytes,252256,bytes
+ECDSA_P256,ota_task_stack_high_watermark,692,count
+ML_DSA_65,firmware_size_bytes,1166224,bytes
+ML_DSA_65,total_ota_duration_us,11855792,us
+ML_DSA_65,download_loop_duration_us,4319317,us
+ML_DSA_65,flash_write_time_us,3169921,us
+ML_DSA_65,sha256_update_time_us,162451,us
+ML_DSA_65,sha256_finalization_time_us,700,us
+ML_DSA_65,signature_verification_algorithm,ML-DSA-65,algorithm
+ML_DSA_65,signature_verification_time_us,33996,us
+ML_DSA_65,free_heap_before_verification_bytes,267752,bytes
+ML_DSA_65,free_heap_after_verification_bytes,269868,bytes
+ML_DSA_65,minimum_free_heap_bytes,251836,bytes
+ML_DSA_65,ota_task_stack_high_watermark,876,count
+ML_DSA_65,signature_size_bytes,3309,bytes
+ML_DSA_65,public_key_size_bytes,1952,bytes

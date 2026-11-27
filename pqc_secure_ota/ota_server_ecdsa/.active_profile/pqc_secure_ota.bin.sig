@@ -1,0 +1,1 @@
+/home/badhri/Desktop/PQC_SECURE_OTA/pqc_secure_ota/ota_profiles/ecdsa/v4_healthy/pqc_secure_ota.bin.sig
